@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Player circle with glow effect -->
+    <path
+        android:fillColor="#4000ff88"
+        android:pathData="M54,54m-30,0a30,30 0,1 1,60 0a30,30 0,1 1,-60 0"/>
+    
+    <path
+        android:fillColor="#8000ff88"
+        android:pathData="M54,54m-22,0a22,22 0,1 1,44 0a22,22 0,1 1,-44 0"/>
+    
+    <path
+        android:fillColor="#00ff88"
+        android:pathData="M54,54m-16,0a16,16 0,1 1,32 0a16,16 0,1 1,-32 0"/>
+    
+    <!-- Highlight -->
+    <path
+        android:fillColor="#80ffffff"
+        android:pathData="M48,48m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0"/>
+    
+    <!-- Up arrow (gravity flip indicator) -->
+    <path
+        android:fillColor="#ffffff"
+        android:pathData="M54,30 L60,38 L56,38 L56,44 L52,44 L52,38 L48,38 Z"/>
+    
+    <!-- Down arrow -->
+    <path
+        android:fillColor="#ffffff"
+        android:pathData="M54,78 L48,70 L52,70 L52,64 L56,64 L56,70 L60,70 Z"/>
+</vector>
